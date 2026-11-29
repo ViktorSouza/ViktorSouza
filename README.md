@@ -108,8 +108,8 @@ Japanese Language Proficiency Test preparation platform.
 <h3 align="center">04 / GitHub Activity</h3>
 
 <p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=ViktorSouza&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=67E8F9&text_color=8B949E" alt="GitHub Statistics"/>
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViktorSouza&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=8B949E&exclude_repo=quiz-maker-2,simple-nextjs-chat,automated-e-commerce,minimalist-dictionary,viktorsouza.github.io2,character-counter,english-extension,real-time-chat,numbers-war" alt="Most Used Languages"/>
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=ViktorSouza&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=67E8F9&text_color=8B949E"/>
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViktorSouza&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=8B949E&exclude_repo=simple-nextjs-chat,viktorsouza.github.io2,character-counter,english-extension,real-time-chat,numbers-war"/>
 </p>
 
 <br/>
@@ -120,11 +120,4 @@ Japanese Language Proficiency Test preparation platform.
   Computer Science · Mathematics · Parallel Computing · German Learning
 </p>
 
-<p align="center">
-  <sub>Always curious. Always building.</sub>
-</p>
-
-<br/>
-
-<!-- Footer -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,100:22D3EE&height=65&section=footer"/>
